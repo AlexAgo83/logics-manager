@@ -40,7 +40,7 @@ const steps = [
     // Coverage tooling was installed in CI under a step named for it, then never
     // invoked: no Python coverage existed while the step name claimed otherwise.
     // `checkPythonCoverageFloor()` reads the data this run writes, below.
-    label: "Logics manager CLI tests",
+    label: "Logics CLI tests",
     command: pythonInvocation.command,
     args: [
       ...pythonInvocation.argsPrefix,
@@ -101,7 +101,7 @@ for (const step of steps.slice(1)) {
   if (step.label === "Logics docs lint (strict status)") {
     continue;
   }
-  if (step.label === "Logics manager CLI tests") {
+  if (step.label === "Logics CLI tests") {
     console.log(`\n==> ${step.label} (running in background)`);
     backgroundStep = startBackgroundStep(step.label, step.command, step.args);
     continue;

@@ -1,4 +1,4 @@
-"""Logics manager package."""
+"""Logics package."""
 
 from .cli import main
 

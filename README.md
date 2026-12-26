@@ -1,6 +1,6 @@
-<img src="clients/shared-web/media/icon.png" alt="Logics Manager icon" width="64" align="left" />
+<img src="clients/shared-web/media/icon.png" alt="Logics icon" width="64" align="left" />
 
-# logics-manager
+# Logics
 
 <br clear="left"/>
 
@@ -12,7 +12,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.3.3-3178C6?logo=typescript&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-5.0.5-6E9F18?logo=vitest&logoColor=white)
 
-**Your project's memory, in Markdown, in your repo.** logics-manager turns requests, backlog
+**Your project's memory, in Markdown, in your repo.** Logics turns requests, backlog
 items, tasks and decisions into plain Markdown documents that live next to your code, so
 every human and every AI assistant picks up the same context instead of starting over.
 
@@ -71,4 +71,4 @@ git and readable in reviews. See [concepts and product shape](docs/concepts.md).
 - [Development and validation](docs/development.md) and [release](docs/release.md): for contributors.
 
 Full index in [`docs/`](docs/README.md). Security reports: see [SECURITY.md](SECURITY.md);
-contributions: [CONTRIBUTING.md](CONTRIBUTING.md). logics-manager is [MIT licensed](LICENSE).
+contributions: [CONTRIBUTING.md](CONTRIBUTING.md). Logics is [MIT licensed](LICENSE).

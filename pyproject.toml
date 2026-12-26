@@ -10,6 +10,10 @@ description = "Canonical Logics CLI"
 readme = "README.md"
 requires-python = ">=3.10"
 
+[project.urls]
+Homepage = "https://logics.stellarok.com"
+Repository = "https://github.com/AlexAgo83/logics-manager"
+
 [project.scripts]
 logics-manager = "logics_manager.cli:main"
 

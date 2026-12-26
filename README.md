@@ -4,6 +4,7 @@
 
 <br clear="left"/>
 
+[![Website](https://img.shields.io/badge/website-logics.stellarok.com-c8786a)](https://logics.stellarok.com)
 [![CI](https://github.com/AlexAgo83/logics-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/AlexAgo83/logics-manager/actions/workflows/ci.yml)
 [![License](https://img.shields.io/github/license/AlexAgo83/logics-manager)](LICENSE)
 ![Version](https://img.shields.io/badge/version-v2.24.9-4C8BF5)

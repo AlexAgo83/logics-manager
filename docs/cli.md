@@ -513,7 +513,7 @@ command is idempotent.
 covering both stale frontmatter and stale/missing wikilinks. `obsidian clean`
 removes the managed `logics_projection: obsidian` frontmatter block, reverses
 every wikilink it added back to its original backtick form, and restores the
-canonical Markdown body byte-for-byte. Logics Manager parsing, linting, audit,
+canonical Markdown body byte-for-byte. Logics parsing, linting, audit,
 flow transitions, and index generation continue to treat the blockquote
 indicators as authoritative; frontmatter and wikilinks are never required to
 parse a document. The normal linter reports a blocking issue when committed

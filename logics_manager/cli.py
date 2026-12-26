@@ -104,7 +104,7 @@ def _expand_json_alias(argv: list[str]) -> list[str]:
 
 def _build_root_help() -> str:
     sections = [
-        "Logics Manager CLI",
+        "Logics CLI",
         "Canonical CLI for Logics workflow, validation, MCP, and runtime ops.",
         "",
         "Usage:",

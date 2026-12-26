@@ -137,7 +137,7 @@ describe("LogicsViewDocumentController", () => {
     await controller.createItem("backlog");
 
     expect(mocks.runPythonWithOutput).not.toHaveBeenCalled();
-    expect(mocks.showErrorMessage.mock.calls[0][0]).toContain("bundled Logics manager runtime is missing");
+    expect(mocks.showErrorMessage.mock.calls[0][0]).toContain("bundled Logics runtime is missing");
     expect(mocks.showErrorMessage.mock.calls[0][0]).toContain("Logics: Check Environment");
   });
 

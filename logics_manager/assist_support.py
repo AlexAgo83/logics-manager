@@ -142,7 +142,7 @@ def _build_request_draft(repo_root: Path, *, intent: str) -> dict[str, object]:
     from_version = _parse_package_version(repo_root)
     needs = [f"Deliver {title.lower()}"]
     context = [
-        "Draft generated locally by logics-manager.",
+        "Draft generated locally by Logics.",
         "No manual skills bootstrap or bridge editing is required.",
     ]
     acceptance = [
@@ -459,7 +459,7 @@ def _build_backlog_groom(repo_root: Path, request_ref: str) -> dict[str, object]
             "# Notes",
             f"- Hybrid rationale: Derived from request `{request_ref}` and kept bounded to one coherent delivery slice.",
             f"- Source file: `logics/request/{request_ref}.md`.",
-            "- Generated locally by logics-manager.",
+            "- Generated locally by Logics.",
             "",
         ]
     ).rstrip() + "\n"
@@ -706,7 +706,7 @@ def _summarize_commit_scope(changed_paths: list[str]) -> tuple[str, str]:
     if any(path.startswith("clients/vscode/src/") or path.startswith("clients/shared-web/media/") for path in changed_paths):
         return "plugin", "Plugin surface changes detected."
     if any(path.startswith("logics_manager/") for path in changed_paths):
-        return "python-runtime", "Native Logics manager changes detected."
+        return "python-runtime", "Native Logics changes detected."
     if any(path.startswith("logics/") for path in changed_paths):
         return "docs", "Workflow documentation changes detected."
     return "misc", "Mixed repository changes detected."

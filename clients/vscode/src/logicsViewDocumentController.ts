@@ -476,7 +476,7 @@ export class LogicsViewDocumentController {
     }
 
     void vscode.window.showErrorMessage(
-      `The bundled Logics manager runtime is missing from the extension installation. Reinstall the extension to restore it. ${this.buildRecoveryGuidance()}`
+      `The bundled Logics runtime is missing from the extension installation. Reinstall the extension to restore it. ${this.buildRecoveryGuidance()}`
     );
     return null;
   }

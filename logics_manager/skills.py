@@ -110,7 +110,7 @@ def _ensure_antigravity_plugin_manifest(plugin_dir: Path) -> None:
             {
                 "name": _ANTIGRAVITY_PLUGIN_NAME,
                 "version": current_version(),
-                "description": "Logics workflow skills and MCP server for logics-manager.",
+                "description": "Logics workflow skills and MCP server.",
                 "author": {"name": "cdx-logics"},
                 "repository": "https://github.com/AlexAgo83/logics-manager.git",
                 "license": "MIT",
@@ -226,7 +226,7 @@ def main(argv: list[str]) -> int:
     parser = argparse.ArgumentParser(prog="logics-manager skills")
     sub = parser.add_subparsers(dest="command", required=True)
 
-    list_parser = sub.add_parser("list", help="List agent skills bundled with logics-manager.")
+    list_parser = sub.add_parser("list", help="List agent skills bundled with Logics.")
     list_parser.add_argument("--format", choices=("text", "json"), default="text")
 
     install = sub.add_parser("install", help="Install bundled agent skills into a harness skills directory.")

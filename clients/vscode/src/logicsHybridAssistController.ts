@@ -731,7 +731,7 @@ export class LogicsHybridAssistController {
     const runtimeEntry = getBundledLogicsManagerScriptPath();
     if (!fs.existsSync(runtimeEntry)) {
       void vscode.window.showErrorMessage(
-        `${options.actionLabel} is unavailable because the bundled Logics manager runtime is missing.`
+        `${options.actionLabel} is unavailable because the bundled Logics runtime is missing.`
       );
       return null;
     }

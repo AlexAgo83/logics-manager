@@ -81,7 +81,7 @@ npm run test:vscode
 
 ### Startup notifications
 
-Automatic notifications are limited to actionable environment drift: an unsupported runtime version, missing bootstrap files, an unavailable global runtime publication source, or dangerous `.gitignore` rules. Version bounds must match the extension's tested release line, and runtime publication accepts either repository workflow skills (`logics/skills`) or Logics Manager's packaged skills (`logics_manager/skill_assets`). Other diagnostics stay in **Logics: Check Environment** instead of appearing at startup.
+Automatic notifications are limited to actionable environment drift: an unsupported runtime version, missing bootstrap files, an unavailable global runtime publication source, or dangerous `.gitignore` rules. Version bounds must match the extension's tested release line, and runtime publication accepts either repository workflow skills (`logics/skills`) or Logics's packaged skills (`logics_manager/skill_assets`). Other diagnostics stay in **Logics: Check Environment** instead of appearing at startup.
 
 ### Browser UI Debugging
 
@@ -130,4 +130,4 @@ that exception before adding it.
 
 ## CDX compatibility
 
-The viewer integration was verified with CDX Manager `0.9.15`. Existing JSON status, run registry, report, and mission calls benefit directly from its stricter status selection, atomic state writes, and process-group timeout cleanup. Account bundle import/export already detects and prefers `--passphrase-stdin`, with the environment-variable path retained only for older CDX versions.
+The viewer integration was verified with CDX `0.9.15`. Existing JSON status, run registry, report, and mission calls benefit directly from its stricter status selection, atomic state writes, and process-group timeout cleanup. Account bundle import/export already detects and prefers `--passphrase-stdin`, with the environment-variable path retained only for older CDX versions.

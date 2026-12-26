@@ -66,7 +66,7 @@ def _logics_bridge_content() -> str:
             "",
             "Core rules:",
             "- Read `logics/instructions.md` before editing workflow docs.",
-            "- Run `logics-manager bootstrap` after updating Logics Manager to refresh this bridge.",
+            "- Run `logics-manager bootstrap` after updating Logics to refresh this bridge.",
             "- Use `logics-manager --help` and subcommand `--help` for the current CLI contract.",
             "- Do not hand-edit Logics indicators, lineage links, Mermaid signatures, or done status.",
             "",

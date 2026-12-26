@@ -91,7 +91,7 @@ Safe editing rules:
 - Do not hand-edit Logics indicators such as `Status`, `Progress`, `Understanding`,
   `Confidence`, lineage links, Mermaid signatures, or generated done/closeout evidence.
 - Keep canonical Logics references as repo-relative paths or refs. `obsidian sync` adds
-  `[[wikilink]]` navigation hints as a derived, opt-in projection: Logics Manager parsing
+  `[[wikilink]]` navigation hints as a derived, opt-in projection: Logics parsing
   never requires them, and canonical files under `logics/` are never rewritten by hand
   from this.
 - Frontmatter, tags, and aliases are not written to canonical files; they only ever exist

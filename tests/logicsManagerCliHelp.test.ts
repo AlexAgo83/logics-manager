@@ -54,7 +54,7 @@ describe("logics-manager CLI help", () => {
     const { status, output } = runCliHelp(["--help"]);
 
     expect(status).toBe(0);
-    expect(output).toContain("Logics Manager CLI");
+    expect(output).toContain("Logics CLI");
     expect(output).toContain("Common workflows:");
     expect(output).toContain("Workflow authoring:");
     expect(output).toContain("Validation:");
@@ -70,7 +70,7 @@ describe("logics-manager CLI help", () => {
 
     expect(status).toBe(0);
     expect(output).toContain("\u001b[");
-    expect(output).toContain("Logics Manager CLI");
+    expect(output).toContain("Logics CLI");
   });
 
   it("prints a rich flow recap on flow --help", () => {

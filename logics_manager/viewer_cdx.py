@@ -639,7 +639,7 @@ def _cdx_mission_prompt(
             action_guidance = request_only_guidance
             schema = "Return concise JSON with keys: summary, findings, recommendations, requestFiles, validationEvidence."
         return "\n".join([
-            "Run a full repository audit for this Logics Manager checkout.",
+            "Run a full repository audit for this Logics checkout.",
             "Focus on correctness bugs, workflow risks, missing validation, stale documentation, and test gaps.",
             write_guidance,
             action_guidance,

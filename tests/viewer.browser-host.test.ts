@@ -2790,8 +2790,8 @@ describe("local viewer browser host", () => {
     expect(dom.window.document.querySelectorAll("#viewer-refresh-menu details.viewer-settings-menu__section")).toHaveLength(6);
     expect(dom.window.document.querySelector("#viewer-refresh-menu details[open]")).toBeNull();
     expect(Array.from(dom.window.document.querySelectorAll("#viewer-refresh-menu details")).every((node) => node.getAttribute("name") === "viewer-settings")).toBe(true);
-    expect(dom.window.document.querySelector('[aria-label="About Logics Manager"]')).not.toHaveProperty("open");
-    expect(dom.window.document.querySelector('[aria-label="About Logics Manager"] [data-action="getting-started"]')?.textContent).toContain("Getting Started");
+    expect(dom.window.document.querySelector('[aria-label="About Logics"]')).not.toHaveProperty("open");
+    expect(dom.window.document.querySelector('[aria-label="About Logics"] [data-action="getting-started"]')?.textContent).toContain("Getting Started");
   });
 
   it("declares conditional project translation and theme screens", () => {
@@ -2885,7 +2885,7 @@ describe("local viewer browser host", () => {
     expect(css).toContain("flex-wrap: wrap");
   });
 
-  it("shows the current Logics Manager version in Settings as a GitHub link", async () => {
+  it("shows the current Logics version in Settings as a GitHub link", async () => {
     const { dom } = createViewerDom({ githubUrl: "https://github.com/example/another-project" });
     const api = dom.window.acquireVsCodeApi();
 

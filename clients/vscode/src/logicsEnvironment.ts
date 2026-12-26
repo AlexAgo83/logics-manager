@@ -354,7 +354,7 @@ async function inspectHybridAssistRuntime(
   if (!fs.existsSync(runtimeEntry)) {
       return {
         state: "unavailable",
-        summary: "Bundled Logics manager runtime entrypoint is missing, so hybrid assist commands are unavailable.",
+        summary: "Bundled Logics runtime entrypoint is missing, so hybrid assist commands are unavailable.",
         backend: null,
         requestedBackend: null,
         degraded: true,

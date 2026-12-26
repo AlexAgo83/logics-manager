@@ -532,6 +532,8 @@ describe("webview harness core behaviors", () => {
     });
 
     const document = dom.window.document;
+    // A hidden board cannot take focus: leave the default Activity screen first.
+    document.getElementById("activity-toggle")?.dispatchEvent(new dom.window.Event("click", { bubbles: true }));
     const modeButton = document.querySelector('[data-action="toggle-view-mode"]');
     modeButton?.dispatchEvent(new dom.window.Event("click", { bubbles: true }));
 

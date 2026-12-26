@@ -5,6 +5,7 @@
   "version": "2.24.9",
   "publisher": "cdx-logics",
   "icon": "clients/shared-web/media/icon.png",
+  "homepage": "https://logics.stellarok.com",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AlexAgo83/logics-manager.git"

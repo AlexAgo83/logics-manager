@@ -10308,7 +10308,7 @@ ${line}` : line;
       const currentVersion = String(latestUpdateInfo.currentVersion || "").trim();
       link.textContent = currentVersion ? `v${currentVersion.replace(/^v/i, "")}` : "v0.0.0";
       link.href = "https://github.com/AlexAgo83/logics-manager";
-      link.title = "Open Logics Manager on GitHub";
+      link.title = "Open Logics on GitHub";
     }
     async function openRepositoryFolder() {
       if (!viewerState.latestRepository.root) {

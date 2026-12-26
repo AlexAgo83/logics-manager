@@ -150,7 +150,7 @@
     "@vscode/vsce": "^4.0.0",
     "esbuild": "^0.28.1",
     "eslint": "^10.2.0",
-    "jsdom": "^31.3.0",
+    "jsdom": "^27.4.0",
     "mermaid": "^12.2.0",
     "typescript": "^5.3.3",
     "vitest": "^5.0.5",
